@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="sans-serif" font-size="12">
+<rect width="640" height="360" fill="white"/>
+<line x1="56" x2="620" y1="316.0" y2="316.0" stroke="#e5e7eb"/>
+<text x="48" y="320.0" text-anchor="end" fill="#555">1.5</text>
+<line x1="56" x2="620" y1="273.7" y2="273.7" stroke="#e5e7eb"/>
+<text x="48" y="277.7" text-anchor="end" fill="#555">2.0</text>
+<line x1="56" x2="620" y1="231.4" y2="231.4" stroke="#e5e7eb"/>
+<text x="48" y="235.4" text-anchor="end" fill="#555">2.5</text>
+<line x1="56" x2="620" y1="189.1" y2="189.1" stroke="#e5e7eb"/>
+<text x="48" y="193.1" text-anchor="end" fill="#555">3.0</text>
+<line x1="56" x2="620" y1="146.9" y2="146.9" stroke="#e5e7eb"/>
+<text x="48" y="150.9" text-anchor="end" fill="#555">3.5</text>
+<line x1="56" x2="620" y1="104.6" y2="104.6" stroke="#e5e7eb"/>
+<text x="48" y="108.6" text-anchor="end" fill="#555">4.0</text>
+<line x1="56" x2="620" y1="62.3" y2="62.3" stroke="#e5e7eb"/>
+<text x="48" y="66.3" text-anchor="end" fill="#555">4.5</text>
+<line x1="56" x2="620" y1="20.0" y2="20.0" stroke="#e5e7eb"/>
+<text x="48" y="24.0" text-anchor="end" fill="#555">5.0</text>
+<text x="56.0" y="334" text-anchor="middle" fill="#555">0</text>
+<text x="197.0" y="334" text-anchor="middle" fill="#555">500</text>
+<text x="338.0" y="334" text-anchor="middle" fill="#555">1000</text>
+<text x="479.0" y="334" text-anchor="middle" fill="#555">1500</text>
+<text x="620.0" y="334" text-anchor="middle" fill="#555">2000</text>
+<text x="338.0" y="352" text-anchor="middle" fill="#333">étape</text>
+<text x="14" y="168.0" text-anchor="middle" fill="#333" transform="rotate(-90 14 168.0)">entropie croisée</text>
+<polyline points="56.0,51.0 126.5,242.4 197.0,265.3 267.5,279.8 338.0,290.0 408.5,297.2 479.0,301.9 549.5,304.9 620.0,306.8" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<polyline points="56.0,51.0 126.5,243.2 197.0,266.7 267.5,281.9 338.0,291.9 408.5,299.5 479.0,304.0 549.5,307.4 620.0,308.7" fill="none" stroke="#c2410c" stroke-width="2"/>
+<line x1="500" x2="524" y1="34" y2="34" stroke="#1d4ed8" stroke-width="2"/>
+<text x="530" y="38" fill="#333">entraînement</text>
+<line x1="500" x2="524" y1="52" y2="52" stroke="#c2410c" stroke-width="2"/>
+<text x="530" y="56" fill="#333">validation</text>
+</svg>

@@ -35,7 +35,30 @@ uv run sample.py --prompt "Il était une fois" --tokens 500 --temperature 0.8
 
 Sans uv : `pip install torch numpy`, puis `python` à la place de `uv run`.
 
-`train.py --help` liste les réglages (taille du modèle, nombre d'étapes, pas d'apprentissage). Les pertes sont écrites dans `out/pertes.csv` et le meilleur modèle dans `out/ckpt.pt`.
+`train.py --help` liste les réglages (taille du modèle, nombre d'étapes, pas d'apprentissage). Les pertes sont écrites dans `out/pertes.csv` et le meilleur modèle dans `out/ckpt.pt` ; `plot.py` trace les courbes en SVG.
+
+## Résultats
+
+Entraînement avec les réglages par défaut (2000 étapes, environ 32 minutes sur le processeur d'un ordinateur portable) sur le tome I des *Misérables* de Victor Hugo, domaine public, [projet Gutenberg](https://www.gutenberg.org/ebooks/17489) : 658 000 caractères, 101 symboles distincts.
+
+![Pertes d'entraînement et de validation](pertes.svg)
+
+La perte de validation passe de 4,63 (soit $\log 101$ : le modèle tire au hasard) à 1,59, c'est-à-dire une perplexité de 4,9 : le modèle hésite en moyenne entre cinq caractères au lieu de cent. Les deux courbes restent collées, donc le modèle ne sur-apprend pas ; il est plutôt limité par sa taille et la durée d'entraînement.
+
+Texte généré à partir de « Jean Valjean » (`python sample.py --prompt "Jean Valjean" --seed 1`) :
+
+```text
+Jean Valjean est bras, comme son évècer à comme la
+petite puice prete. Le vitudable chevaux de voyager.
+
+--Livre, r'est me chantin d'une nomme de Maglon sur le gret que venuf
+auvres qu'il était vieux que livrait:
+
+--Eh, doyance, monsiant. Il était des la jours dire en crouvert et le bonne sair
+tant dit:
+```
+
+Le modèle n'a vu que des caractères, sans dictionnaire ni grammaire. Il a pourtant appris l'orthographe des mots courants, les apostrophes, la ponctuation, les retours à la ligne et les tirets des dialogues du livre. Le sens, lui, demanderait un modèle beaucoup plus grand et plus de texte.
 
 ## Tests
 
