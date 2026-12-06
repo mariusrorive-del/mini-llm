@@ -1,0 +1,9 @@
+[project]
+name = "mini-llm"
+version = "0.1.0"
+description = "Un petit modèle de langage (GPT) codé et entraîné depuis zéro, pour apprendre"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "torch>=2.15.0",
+]
